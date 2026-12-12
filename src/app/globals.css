@@ -3,31 +3,37 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg-primary: #ffffff;
-  --bg-secondary: #f4f5f4;
-  --text-primary: #141414;
-  --text-secondary: #52525b;
-  --border-color: #e4e4e7;
-  --brand-green: #8CFF8C;
+  --bg-primary: #F4F6F5;
+  --bg-surface: #FCFCFC;
+  --bg-muted: #EAEFED;
+  --text-primary: #1C211E;
+  --text-secondary: #5A655E;
+  --border-color: #DCE2DE;
+  --brand-primary: #8CFF8C;
+  --brand-secondary: #A6FFA6;
 }
 
 .dark {
-  --bg-primary: #0f1110;
-  --bg-secondary: #171a18;
-  --text-primary: #f4f4f5;
-  --text-secondary: #a1a1aa;
-  --border-color: rgba(255, 255, 255, 0.1);
-  --brand-green: #8CFF8C;
+  --bg-primary: #161B18;
+  --bg-surface: #1F2622;
+  --bg-muted: #28312C;
+  --text-primary: #F1F5F2;
+  --text-secondary: #9BA69F;
+  --border-color: rgba(140, 255, 140, 0.14);
+  --brand-primary: #8CFF8C;
+  --brand-secondary: #A6FFA6;
 }
 
 @theme inline {
   --font-sans: var(--font-dastkhat), ui-sans-serif, system-ui, sans-serif;
   --color-bg-primary: var(--bg-primary);
-  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-muted: var(--bg-muted);
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-border-main: var(--border-color);
-  --color-brand: var(--brand-green);
+  --color-brand: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
 }
 
 body {

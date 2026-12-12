@@ -24,20 +24,19 @@ export default function RootLayout({
     <html
       lang="fa"
       dir="rtl"
-      className={`${dastkhatBar.variable} dark`}
+      className={dastkhatBar.variable}
       suppressHydrationWarning
     >
       <head>
-        {/* اسکریپت جلوگیری از پرش تم هنگام رفرش صفحه (تشخیص تم ذخیره شده کاربر) */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
               try {
                 const savedTheme = localStorage.getItem('tavana-theme');
-                if (savedTheme === 'light') {
-                  document.documentElement.classList.remove('dark');
-                } else {
+                if (savedTheme === 'dark') {
                   document.documentElement.classList.add('dark');
+                } else {
+                  document.documentElement.classList.remove('dark');
                 }
               } catch (e) {}
             `,
